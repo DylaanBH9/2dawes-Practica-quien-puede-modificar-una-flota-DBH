@@ -1,6 +1,7 @@
 # Práctica: ¿quién puede modificar una flota?
 
 **Corte analizado:** `cf09a6ff793e7bd305c7beef15ae0656dd22eff1` (coincide con `cf09a6f`).
+**Repositorio de entrega:** https://github.com/DylaanBH9/2dawes-Practica-quien-puede-modificar-una-flota-DBH
 **Entorno:** OpenJDK 25.0.2, Spring Boot con H2 en memoria, instancia local en `http://localhost:8082`.
 **Cuentas de prueba:** tres cuentas propias: `jugador1` (creador de la partida), `jugador2` (rival) y una tercera cuenta ajena. Las contraseñas, los tokens y la clave JWT no se reproducen en este informe.
 

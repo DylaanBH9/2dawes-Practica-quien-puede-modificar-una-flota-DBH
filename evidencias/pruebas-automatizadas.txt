@@ -1,0 +1,10 @@
+$ ./mvnw -Dtest=ShipUpdateHttpTest,GamePrivacyHttpTest,MultiplayerClosureHttpTest test
+
+Running es.daw2a.bshipalong.web.MultiplayerClosureHttpTest
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.952 s -- in es.daw2a.bshipalong.web.MultiplayerClosureHttpTest
+Running es.daw2a.bshipalong.web.GamePrivacyHttpTest
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.873 s -- in es.daw2a.bshipalong.web.GamePrivacyHttpTest
+Running es.daw2a.bshipalong.web.ShipUpdateHttpTest
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.126 s -- in es.daw2a.bshipalong.web.ShipUpdateHttpTest
+Tests run: 10, Failures: 0, Errors: 0, Skipped: 0
+BUILD SUCCESS

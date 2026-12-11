@@ -1,0 +1,1 @@
+{"id":1,"boardSize":10,"status":"PENDING","createdAt":"2026-12-11T20:10:39.388272","ships":[{"id":1,"shipName":"Patrulla","length":2,"startX":0,"startY":0,"isHorizontal":true,"sunk":false}],"attacks":[],"creatorBoardId":1,"turnBoardId":null,"winnerBoardId":null,"ownBoardId":1}
